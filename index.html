@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es-CR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="TrainerME — Gestión de clientes, rutinas, retos, progreso y pagos para entrenadores personales en Costa Rica.">
+  <title>TrainerME · Gestión para entrenadores personales</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2048%2048'%3E%3Crect%20x='3'%20y='7'%20width='7'%20height='16'%20rx='3'%20fill='%232563EB'/%3E%3Crect%20x='38'%20y='7'%20width='7'%20height='16'%20rx='3'%20fill='%232563EB'/%3E%3Crect%20x='10'%20y='12'%20width='28'%20height='6.5'%20rx='3.25'%20fill='%232563EB'/%3E%3Crect%20x='21'%20y='12'%20width='6'%20height='30'%20rx='3'%20fill='%232563EB'/%3E%3Ccircle%20cx='24'%20cy='40'%20r='3'%20fill='%23A3E635'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div id="landing">
+    <nav class="landing-nav">
+      <span class="logo-lockup">
+        <svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="7" width="7" height="16" rx="3" fill="#2563EB"/><rect x="38" y="7" width="7" height="16" rx="3" fill="#2563EB"/><rect x="10" y="12" width="28" height="6.5" rx="3.25" fill="#2563EB"/><rect x="21" y="12" width="6" height="30" rx="3" fill="#2563EB"/><circle cx="24" cy="40" r="3" fill="#A3E635"/></svg>
+        <span class="wordmark">Trainer<em>ME</em></span>
+      </span>
+      <div class="landing-nav-links">
+        <a href="#funciones">Funciones</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#precios">Precios</a>
+        <a href="#faq">Preguntas</a>
+        <button class="btn btn-primary btn-sm" data-goto="register">Comenzar gratis</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div>
+        <span class="hero-badge"><i data-lucide="map-pin"></i> Hecho para entrenadores en Costa Rica</span>
+        <h1>Tus clientes. Sus rutinas. Su <span class="hl">progreso</span>. Todo en un solo lugar.</h1>
+        <p class="lead">TrainerME reúne fichas de clientes, rutinas, retos físicos, seguimiento de peso y calorías, agenda y pagos en colones. Diseñado para usarse desde el celular entre sesión y sesión.</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" data-goto="register">Comenzar gratis <i data-lucide="arrow-right"></i></button>
+          <button class="btn btn-ghost" data-goto="login">Iniciar sesión</button>
+        </div>
+        <span class="hero-trust"><i data-lucide="check-circle-2"></i> Sin tarjeta de crédito · Datos de ejemplo incluidos</span>
+      </div>
+      <div class="mockup" role="img" aria-label="Vista previa de la aplicación TrainerME">
+        <div class="mockup-top">
+          <span class="mockup-dot" style="background:#F87171"></span>
+          <span class="mockup-dot" style="background:#FBBF24"></span>
+          <span class="mockup-dot" style="background:#A3E635"></span>
+        </div>
+        <div class="mockup-screen">
+          <div class="mockup-row">
+            <div class="mockup-stat"><b>5</b><span>Clientes</span></div>
+            <div class="mockup-stat"><b>3</b><span>Retos</span></div>
+            <div class="mockup-stat"><b>₡98.000</b><span>Cobrado</span></div>
+          </div>
+          <div class="mockup-chart">
+            <i style="height:45%"></i><i style="height:70%"></i><i style="height:38%"></i><i style="height:88%"></i><i style="height:58%"></i><i style="height:75%"></i><i style="height:95%"></i>
+          </div>
+          <div class="mockup-list">
+            <div class="mockup-item"><span class="mk-dot"></span> Carlos Mora · 07:00</div>
+            <div class="mockup-item"><span class="mk-dot"></span> María Solís · 09:30</div>
+            <div class="mockup-item"><span class="mk-dot"></span> Reto “Bajar 5 kg” · 52%</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="section" id="problemas">
+      <div class="section-head reveal">
+        <span class="kicker">El problema</span>
+        <h2>Deje de administrar con parches</h2>
+        <p>Su trabajo es entrenar, no perseguir información dispersa.</p>
+      </div>
+      <div class="problemas-grid">
+        <div class="card problema-card reveal" data-delay="1">
+          <div class="problema-icon"><i data-lucide="table"></i></div>
+          <h3>El Excel interminable</h3>
+          <p>Hojas que se pierden, fórmulas rotas y versiones viejas en cada dispositivo.</p>
+        </div>
+        <div class="card problema-card reveal" data-delay="2">
+          <div class="problema-icon"><i data-lucide="notebook-pen"></i></div>
+          <h3>El cuaderno de apuntes</h3>
+          <p>Pesos, medidas y rutinas a mano que nadie encuentra cuando hace falta.</p>
+        </div>
+        <div class="card problema-card reveal" data-delay="3">
+          <div class="problema-icon"><i data-lucide="message-square-off"></i></div>
+          <h3>Mensajes sueltos de WhatsApp</h3>
+          <p>Rutinas en fotos, pagos sin registrar y recordatorios que se olvidan.</p>
+        </div>
+      </div>
+      <div class="solucion-strip reveal">
+        <i data-lucide="sparkles"></i>
+        Con TrainerME todo queda en un solo lugar: clientes, rutinas, retos, progreso y pagos.
+      </div>
+    </section>
+
+    <section class="section" id="funciones">
+      <div class="section-head reveal">
+        <span class="kicker">Funciones</span>
+        <h2>Todo lo que su negocio necesita</h2>
+        <p>Siete módulos pensados para el día a día del entrenador personal.</p>
+      </div>
+      <div class="funciones-grid">
+        <div class="card funcion-card reveal"><div class="funcion-icon"><i data-lucide="users"></i></div><h3>Fichas de clientes</h3><p>Objetivo, teléfono, pesos, medidas y notas. WhatsApp a un toque.</p></div>
+        <div class="card funcion-card reveal" data-delay="1"><div class="funcion-icon"><i data-lucide="dumbbell"></i></div><h3>Rutinas</h3><p>Rutinas por día con ejercicios, series y repeticiones. Asigne y duplique en segundos.</p></div>
+        <div class="card funcion-card reveal" data-delay="2"><div class="funcion-icon lime"><i data-lucide="target"></i></div><h3>Retos físicos</h3><p>“Bajar 5 kg en 30 días” o “30 días de cardio”, con barra de progreso animada.</p></div>
+        <div class="card funcion-card reveal"><div class="funcion-icon lime"><i data-lucide="trending-up"></i></div><h3>Peso y calorías</h3><p>Registro de peso, medidas y calorías por sesión, con gráficas por cliente.</p></div>
+        <div class="card funcion-card reveal" data-delay="1"><div class="funcion-icon"><i data-lucide="calendar-days"></i></div><h3>Recordatorios de sesiones</h3><p>Agenda semanal y mensual con recordatorio del día.</p></div>
+        <div class="card funcion-card reveal" data-delay="2"><div class="funcion-icon"><i data-lucide="wallet"></i></div><h3>Control de pagos</h3><p>Efectivo, SINPE Móvil o transferencia. Pagado o pendiente, en colones.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="como-funciona">
+      <div class="section-head reveal">
+        <span class="kicker">Cómo funciona</span>
+        <h2>Empiece en tres pasos</h2>
+      </div>
+      <div class="pasos-grid">
+        <div class="card paso reveal"><h3>Cree su cuenta gratis</h3><p>Regístrese con correo y contraseña o con Google. En un minuto está dentro del panel.</p></div>
+        <div class="card paso reveal" data-delay="1"><h3>Registre sus clientes y rutinas</h3><p>Cree fichas, arme rutinas por día y asígnelas. Active retos para motivar.</p></div>
+        <div class="card paso reveal" data-delay="2"><h3>Dé seguimiento y cobre</h3><p>Marque sesiones, anote progreso y controle pagos pendientes desde el celular.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="precios">
+      <div class="section-head reveal">
+        <span class="kicker">Precios</span>
+        <h2>Simple y en colones</h2>
+        <p>Empiece gratis y suba a Pro cuando su negocio crezca.</p>
+      </div>
+      <div class="precios-grid">
+        <div class="card precio-card reveal">
+          <h3>Gratis</h3>
+          <p class="precio-desc">Para probar la herramienta.</p>
+          <div class="precio-monto">₡0 <small>/ mes</small></div>
+          <ul class="precio-list">
+            <li><i data-lucide="check"></i> Hasta 3 clientes</li>
+            <li><i data-lucide="check"></i> Rutinas básicas</li>
+            <li><i data-lucide="check"></i> Registro de peso y calorías</li>
+            <li class="no"><i data-lucide="minus"></i> Retos y fotos de progreso</li>
+            <li class="no"><i data-lucide="minus"></i> Agenda con recordatorios</li>
+            <li class="no"><i data-lucide="minus"></i> Control de pagos</li>
+          </ul>
+          <button class="btn btn-ghost" style="width:100%" data-goto="register">Comenzar gratis</button>
+        </div>
+        <div class="card precio-card destacada reveal" data-delay="1">
+          <span class="precio-tag">Recomendado</span>
+          <h3>Pro</h3>
+          <p class="precio-desc">Para entrenadores en serio.</p>
+          <div class="precio-monto">₡<span contenteditable="true" spellcheck="false">9.900</span> <small>/ mes</small></div>
+          <ul class="precio-list">
+            <li><i data-lucide="check"></i> Clientes ilimitados</li>
+            <li><i data-lucide="check"></i> Retos con barra de progreso</li>
+            <li><i data-lucide="check"></i> Fotos de progreso</li>
+            <li><i data-lucide="check"></i> Agenda con recordatorios</li>
+            <li><i data-lucide="check"></i> Control de pagos y mensualidad</li>
+          </ul>
+          <button class="btn btn-primary" style="width:100%" data-goto="register">Probar Pro <i data-lucide="arrow-right"></i></button>
+        </div>
+      </div>
+      <p class="precio-nota">Los montos son editables: haga clic sobre el precio para ajustarlo a su negocio.</p>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-head reveal">
+        <span class="kicker">Preguntas frecuentes</span>
+        <h2>Resolvemos sus dudas</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item card reveal">
+          <summary>¿Necesito saber de tecnología? <i data-lucide="chevron-down"></i></summary>
+          <div class="faq-body">No. TrainerME está pensado para usarse desde el celular: registrar una sesión toma dos toques, y todo lo demás son formularios simples en español.</div>
+        </details>
+        <details class="faq-item card reveal" data-delay="1">
+          <summary>¿Funciona sin internet? <i data-lucide="chevron-down"></i></summary>
+          <div class="faq-body">La aplicación guarda su información en su propio dispositivo, así que lo registrado queda disponible aunque cierre el navegador. Para respaldo en la nube, contáctenos por WhatsApp.</div>
+        </details>
+        <details class="faq-item card reveal" data-delay="2">
+          <summary>¿Mis clientes ven mis datos? <i data-lucide="chevron-down"></i></summary>
+          <div class="faq-body">No. Cada entrenador solo ve su propia información. Sus clientes, rutinas, retos y pagos quedan separados de otras cuentas.</div>
+        </details>
+        <details class="faq-item card reveal" data-delay="3">
+          <summary>¿Qué métodos de pago puedo registrar? <i data-lucide="chevron-down"></i></summary>
+          <div class="faq-body">Efectivo, SINPE Móvil y transferencia bancaria. Cada pago se marca como pagado o pendiente y se suma al total mensual en colones.</div>
+        </details>
+        <details class="faq-item card reveal" data-delay="3">
+          <summary>¿Puedo usar mis propios precios? <i data-lucide="chevron-down"></i></summary>
+          <div class="faq-body">Sí. El precio del plan Pro en esta página es editable y dentro de la aplicación usted define el monto de cada mensualidad.</div>
+        </details>
+      </div>
+    </section>
+
+    <footer class="landing-footer">
+      <div class="footer-inner">
+        <div>
+          <span class="logo-lockup">
+            <svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="7" width="7" height="16" rx="3" fill="#2563EB"/><rect x="38" y="7" width="7" height="16" rx="3" fill="#2563EB"/><rect x="10" y="12" width="28" height="6.5" rx="3.25" fill="#2563EB"/><rect x="21" y="12" width="6" height="30" rx="3" fill="#2563EB"/><circle cx="24" cy="40" r="3" fill="#A3E635"/></svg>
+            <span class="wordmark">Trainer<em>ME</em></span>
+          </span>
+          <p>El asistente del entrenador personal en Costa Rica. Clientes, rutinas, retos, progreso y pagos en un solo lugar.</p>
+          <a class="btn btn-whatsapp btn-sm" href="https://wa.me/50688887654?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20TrainerME" target="_blank" rel="noopener"><i data-lucide="message-circle"></i> Escribirnos por WhatsApp</a>
+        </div>
+        <div>
+          <h4>Producto</h4>
+          <ul class="footer-links">
+            <li><a href="#funciones">Funciones</a></li>
+            <li><a href="#como-funciona">Cómo funciona</a></li>
+            <li><a href="#precios">Precios</a></li>
+            <li><a href="#faq">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Cuenta</h4>
+          <ul class="footer-links">
+            <li><a href="#/auth" data-goto="register">Crear cuenta</a></li>
+            <li><a href="#/auth" data-goto="login">Iniciar sesión</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2025 TrainerME · San José, Costa Rica</div>
+    </footer>
+  </div>
+
+  <div id="auth" hidden>
+    <div class="auth-wrap">
+      <div class="auth-form-side">
+        <button class="auth-brand logo-lockup" id="auth-logo-btn" title="Volver al inicio">
+          <svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="7" width="7" height="16" rx="3" fill="#2563EB"/><rect x="38" y="7" width="7" height="16" rx="3" fill="#2563EB"/><rect x="10" y="12" width="28" height="6.5" rx="3.25" fill="#2563EB"/><rect x="21" y="12" width="6" height="30" rx="3" fill="#2563EB"/><circle cx="24" cy="40" r="3" fill="#A3E635"/></svg>
+          <span class="wordmark">Trainer<em>ME</em></span>
+        </button>
+        <div class="auth-card">
+          <div class="auth-tabs">
+            <button class="auth-tab active" data-tab="login">Iniciar sesión</button>
+            <button class="auth-tab" data-tab="register">Crear cuenta</button>
+          </div>
+
+          <div id="auth-login">
+            <h2>Bienvenido de nuevo</h2>
+            <p class="auth-sub">Entre para ver a sus clientes y su agenda.</p>
+            <form id="login-form" class="auth-form">
+              <label class="field"><span>Correo electrónico</span><input type="email" id="login-email" placeholder="nombre@correo.com" required></label>
+              <label class="field"><span>Contraseña</span><input type="password" id="login-pass" placeholder="••••••••" required></label>
+              <p class="auth-err" id="login-err"></p>
+              <p class="auth-link"><a href="#" id="to-recover">¿Olvidó su contraseña?</a></p>
+              <button type="submit" class="btn btn-primary">Iniciar sesión</button>
+              <div class="divider">o</div>
+              <button type="button" class="btn btn-google" id="google-btn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.9-.1-1.5-.2-2.2H12v4.2h6.5c-.1 1-.8 2.6-2.4 3.7l3.7 2.9c2.2-2 3.7-5 3.7-8.6z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 7.9-2.9l-3.7-2.9c-1 .7-2.4 1.2-4.2 1.2-3.2 0-5.9-2.1-6.9-5l-3.9 3C3.1 21.3 7.2 24 12 24z"/><path fill="#FBBC05" d="M5.1 14.4c-.3-.7-.4-1.5-.4-2.4s.1-1.7.4-2.4l-3.9-3C.4 8.2 0 10 0 12s.4 3.8 1.2 5.4l3.9-3z"/><path fill="#EA4335" d="M12 4.7c2.3 0 3.8 1 4.7 1.8l3.4-3.3C18 1.2 15.2 0 12 0 7.2 0 3.1 2.7 1.2 6.6l3.9 3c1-2.9 3.7-4.9 6.9-4.9z"/></svg>
+                Continuar con Google
+              </button>
+            </form>
+          </div>
+
+          <div id="auth-register" hidden>
+            <h2>Cree su cuenta</h2>
+            <p class="auth-sub">Gratis y con datos de ejemplo para explorar.</p>
+            <form id="register-form" class="auth-form">
+              <label class="field"><span>Nombre del entrenador</span><input type="text" id="reg-nombre" placeholder="Ej. Andrea Vargas" required></label>
+              <label class="field"><span>Correo electrónico</span><input type="email" id="reg-email" placeholder="nombre@correo.com" required></label>
+              <label class="field"><span>Contraseña</span><input type="password" id="reg-pass" placeholder="Mínimo 6 caracteres" required></label>
+              <p class="auth-err" id="register-err"></p>
+              <button type="submit" class="btn btn-primary">Crear cuenta gratis</button>
+              <div class="divider">o</div>
+              <button type="button" class="btn btn-google" id="google-btn-reg">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.9-.1-1.5-.2-2.2H12v4.2h6.5c-.1 1-.8 2.6-2.4 3.7l3.7 2.9c2.2-2 3.7-5 3.7-8.6z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 7.9-2.9l-3.7-2.9c-1 .7-2.4 1.2-4.2 1.2-3.2 0-5.9-2.1-6.9-5l-3.9 3C3.1 21.3 7.2 24 12 24z"/><path fill="#FBBC05" d="M5.1 14.4c-.3-.7-.4-1.5-.4-2.4s.1-1.7.4-2.4l-3.9-3C.4 8.2 0 10 0 12s.4 3.8 1.2 5.4l3.9-3z"/><path fill="#EA4335" d="M12 4.7c2.3 0 3.8 1 4.7 1.8l3.4-3.3C18 1.2 15.2 0 12 0 7.2 0 3.1 2.7 1.2 6.6l3.9 3c1-2.9 3.7-4.9 6.9-4.9z"/></svg>
+                Continuar con Google
+              </button>
+            </form>
+          </div>
+
+          <div id="auth-recover" hidden>
+            <h2>Recuperar contraseña</h2>
+            <p class="auth-sub">Le enviaremos un enlace para restablecerla.</p>
+            <form id="recover-form" class="auth-form">
+              <label class="field"><span>Correo electrónico</span><input type="email" id="rec-email" placeholder="nombre@correo.com" required></label>
+              <p class="recover-msg" id="recover-msg"></p>
+              <button type="submit" class="btn btn-primary">Enviar enlace</button>
+              <button type="button" class="btn btn-ghost" id="recover-cancel">Volver a iniciar sesión</button>
+            </form>
+          </div>
+
+          <p class="demo-hint">Pruebe la demo: pro@trainerme.cr · contraseña demo1234</p>
+        </div>
+      </div>
+      <div class="auth-visual">
+        <div class="logo-zone">
+          <svg class="logo-big" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="7" width="7" height="16" rx="3" fill="#FFFFFF"/><rect x="38" y="7" width="7" height="16" rx="3" fill="#FFFFFF"/><rect x="10" y="12" width="28" height="6.5" rx="3.25" fill="#FFFFFF"/><rect x="21" y="12" width="6" height="30" rx="3" fill="#FFFFFF"/><circle cx="24" cy="40" r="3" fill="#A3E635"/></svg>
+          <div class="wordmark">Trainer<em>ME</em></div>
+        </div>
+        <p>Sus clientes, sus rutinas y su progreso. Todo en un solo lugar, en colones y a su medida.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="app" hidden>
+    <aside id="sidebar">
+      <div class="sidebar-logo logo-lockup">
+        <svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="7" width="7" height="16" rx="3" fill="#2563EB"/><rect x="38" y="7" width="7" height="16" rx="3" fill="#2563EB"/><rect x="10" y="12" width="28" height="6.5" rx="3.25" fill="#2563EB"/><rect x="21" y="12" width="6" height="30" rx="3" fill="#2563EB"/><circle cx="24" cy="40" r="3" fill="#A3E635"/></svg>
+        <span class="wordmark">Trainer<em>ME</em></span>
+      </div>
+      <nav id="sidebar-nav"></nav>
+      <div class="sidebar-foot">
+        <div class="trainer-profile">
+          <span class="avatar" id="trainer-avatar">TM</span>
+          <div>
+            <div id="trainer-name">Entrenador</div>
+            <div id="trainer-email"></div>
+          </div>
+        </div>
+        <div class="foot-actions">
+          <button class="icon-btn" data-theme-toggle title="Cambiar tema"><i data-lucide="moon"></i></button>
+          <button class="icon-btn" id="logout-btn" title="Cerrar sesión"><i data-lucide="log-out"></i></button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header id="topbar">
+        <h1 id="page-title">Panel</h1>
+        <div class="topbar-actions">
+          <button class="icon-btn" data-theme-toggle title="Cambiar tema"><i data-lucide="moon"></i></button>
+          <button class="icon-btn" id="logout-btn-m" title="Cerrar sesión"><i data-lucide="log-out"></i></button>
+        </div>
+      </header>
+      <main id="view"></main>
+    </div>
+
+    <nav id="bottomnav"></nav>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+
+  <noscript>TrainerME necesita JavaScript para funcionar. Actívelo e intente de nuevo.</noscript>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
